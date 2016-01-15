@@ -1,25 +1,21 @@
 # THIS MAY OR MAY NOT WORK (guide is outdated)
 
 Tested on a Windows7 32bit VM.
+b
+- Install [msys2](https://msys2.github.io/) on `C:\msys32`. When the wizard asks, don't open the shell. 
 
-- Install [msys2](https://msys2.github.io/) on C:\msys2. When the wizard asks, don't open the shell. 
-
-From now on, you need to use mingw32_shell.bat from C:\msys2. Open up a shell and go:
-- `pacman -Syu`
-- exit the shell and open it up again
-- `pacman -S --needed --noconfirm git mingw-w64-i686-{gcc,pkg-config,make,cmake,openssl,libogg,opusfile,opus-tools,SDL2,SDL2_image,glew,freetype,ftgl,python3{,-{numpy,Pillow}}}`
-- clone openage:
-```
-cd ~
+From now on, you need to use `mingw32_shell.bat` from `C:\msys32`. Open up a shell and go:
+- `pacman -Syu --noconfirm`
+- probably it will break because of runtime updates, so exit the shell and open it up again before continuing
+- `pacman -S --needed --noconfirm git mingw-w64-i686-{gcc,pkg-config,make,cmake,openssl,libogg,opusfile,opus-tools,SDL2,SDL2_image,libepoxy,freetype,ftgl,python3{,-{numpy,Pillow}}}`
+- clone openage: ```
 git clone https://github.com/SFTtech/openage
 cd openage
 ```
-- cmake magic!:
-```
+- cmake magic: ```
 mkdir build && cd build
 cmake -G "MSYS Makefiles" ..
 make
-cd ..
 ```
 - you might need to install dejavu serif from http://sourceforge.net/projects/dejavu/files/dejavu/2.34/dejavu-fonts-ttf-2.34.zip
 
@@ -31,8 +27,6 @@ PYTHONPATH=py python3 -m openage.convert -v media -o "assets/converted" "/c/Prog
 ```
 find ./assets/converted/ | grep 'docx$' | xargs -n1 sed -rie 's/\r\n/\n/'
 ```
-- enjoy openage on MSYS2! :dancer: 
-
-```
-./build/cpp/openage
+- enjoy openage on MSYS2! :dancer: ```
+~/openage/build/cpp/openage
 ```
