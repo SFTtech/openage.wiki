@@ -15,7 +15,7 @@ pacman -Syu --noconfirm
 
 - install openage deps
 ```
-pacman -S --needed --noconfirm git mingw-w64-i686-{\
+pacman -S --needed --noconfirm git cmake mingw-w64-i686-{\
   gcc,pkg-config,make,cmake,openssl,libogg,opusfile,opus-tools,\
   SDL2,SDL2_image,libepoxy,freetype,ftgl,python3{,-{numpy,Pillow}}}
 ```
@@ -26,10 +26,10 @@ git clone https://github.com/SFTtech/openage
 cd openage
 ```
 
-- cmake magic:
+- cmake magic: // what's the difference between "MSYS Makefiles" and "MinGW Makefiles"?
 ```
 mkdir build && cd build
-cmake -G "MSYS Makefiles" ..
+cmake -G "MSYS Makefiles" .. 
 make
 ```
 
