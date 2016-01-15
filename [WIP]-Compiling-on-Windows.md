@@ -8,11 +8,13 @@ From now on, you need to use `mingw32_shell.bat` from `C:\msys32`. Open up a she
 - `pacman -Syu --noconfirm`
 - probably it will break because of runtime updates, so exit the shell and open it up again before continuing
 - `pacman -S --needed --noconfirm git mingw-w64-i686-{gcc,pkg-config,make,cmake,openssl,libogg,opusfile,opus-tools,SDL2,SDL2_image,libepoxy,freetype,ftgl,python3{,-{numpy,Pillow}}}`
-- clone openage: ```
+- clone openage:
+```
 git clone https://github.com/SFTtech/openage
 cd openage
 ```
-- cmake magic: ```
+- cmake magic:
+```
 mkdir build && cd build
 cmake -G "MSYS Makefiles" ..
 make
