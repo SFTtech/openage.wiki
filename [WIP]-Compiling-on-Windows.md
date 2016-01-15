@@ -1,6 +1,4 @@
-# THIS MAY OR MAY NOT WORK (guide is outdated)
-
-Tested on a Windows7 32bit VM.
+### This guide is in a transition state: it will morph into a shell script soon™ 
 
 - Install [msys2](https://msys2.github.io/) on `C:\msys32`. When the wizard asks, don't open the shell. 
 
@@ -32,10 +30,14 @@ git clone https://github.com/SFTtech/openage
 cd openage
 ```
 
-- cmake magic: // what's the difference between "MSYS Makefiles" and "MinGW Makefiles"?
+- cmake magic:
 ```
 mkdir build && cd build
 cmake -G "MSYS Makefiles" .. 
+```
+
+- just build it already! (note: this still breaks, needs moar patching)
+```
 make
 ```
 
