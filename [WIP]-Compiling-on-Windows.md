@@ -17,12 +17,12 @@ pacman -Syu --noconfirm
 ```
 pacman -S --needed --noconfirm git make cmake mingw-w64-i686-{\
   gcc,pkg-config,make,cmake,openssl,libogg,opusfile,opus-tools,\
-  SDL2,SDL2_image,libepoxy,freetype,ftgl,python3{,-{numpy,Pillow}}}
+  SDL2,SDL2_image,libepoxy,freetype,ftgl,python3{,-{pip,numpy,Pillow}}}
 ```
 
-- install cython via pip:
+- install cython via pip3:
 ```
-pip install cython
+pip3 install cython
 ```
 
 - clone openage:
