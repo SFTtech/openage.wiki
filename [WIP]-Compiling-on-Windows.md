@@ -6,7 +6,8 @@ b
 
 From now on, you need to use `mingw32_shell.bat` from `C:\msys32`. Open up a shell and go:
 
-- update base packages: ```
+- update base packages:
+```
 pacman -Syu --noconfirm
 ```
 
