@@ -1,7 +1,7 @@
 # THIS MAY OR MAY NOT WORK (guide is outdated)
 
 Tested on a Windows7 32bit VM.
-b
+
 - Install [msys2](https://msys2.github.io/) on `C:\msys32`. When the wizard asks, don't open the shell. 
 
 From now on, you need to use `mingw32_shell.bat` from `C:\msys32`. Open up a shell and go:
@@ -18,6 +18,11 @@ pacman -Syu --noconfirm
 pacman -S --needed --noconfirm git make cmake mingw-w64-i686-{\
   gcc,pkg-config,make,cmake,openssl,libogg,opusfile,opus-tools,\
   SDL2,SDL2_image,libepoxy,freetype,ftgl,python3{,-{numpy,Pillow}}}
+```
+
+- install cython via pip:
+```
+pip install cython
 ```
 
 - clone openage:
