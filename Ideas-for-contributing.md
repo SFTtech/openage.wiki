@@ -1,0 +1,9 @@
+We try to keep our organizational information as redundancy-free as possible to avoid outdating and friends.
+
+Tasks are organized in the issue tracker.
+There are:
+* [tasks that can be started right away](https://github.com/SFTtech/openage/issues?q=is%3Aissue+is%3Aopen+label%3A%22just+do+it%22)
+* [tasks that need more design work first](https://github.com/SFTtech/openage/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal)
+
+If you have new ideas yourself, for things that need optimizations, are bugs or whatever, create new issues.
+If in doubt, look at our [contributing guide](https://github.com/SFTtech/openage/blob/master/doc/contributing.md).
