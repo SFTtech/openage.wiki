@@ -1,6 +1,7 @@
-We try to keep our organizational information as redundancy-free as possible to avoid outdating and friends.
+**An overview of what is currently going on in openage is [the project planning](https://github.com/SFTtech/openage/projects).**
 
-Tasks are organized in the issue tracker.
+Our projects consist of tasks. Tasks are organized in the issue tracker.
+
 There are:
 * [tasks that can be started right away](https://github.com/SFTtech/openage/issues?q=is%3Aissue+is%3Aopen+label%3A%22just+do+it%22)
 * [tasks that need more design work first](https://github.com/SFTtech/openage/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal)
