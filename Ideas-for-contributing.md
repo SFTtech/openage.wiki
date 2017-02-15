@@ -1,4 +1,4 @@
-**An overview of what is currently going on in openage is [the project planning](https://github.com/SFTtech/openage/projects).**
+**An overview of what is currently going on in openage is [the project planning](https://github.com/SFTtech/openage/projects)** and of course the [pull requests](https://github.com/SFTtech/openage/pulls).
 
 Our projects consist of tasks. Tasks are organized in the issue tracker.
 
