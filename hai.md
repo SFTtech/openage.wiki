@@ -2,8 +2,23 @@ Welcome!
 
 This [wiki](https://github.com/SFTtech/openage/wiki) should only get content relevant for openage endusers, modders, artists etc.
 
+Overview
+--------
+
 * [[Contribution ideas|Ideas-for-contributing]]
 
-Developer documentation always [accompanies the main repository](https://github.com/SFTtech/openage/tree/master/doc) to evolve with the source code. Endusers should get information about tips and tricks, setup help and whatever you can think of.
 
-If in doubt where to put stuff, just ask in IRC at [freenode.net#sfttech](https://webchat.freenode.net/?channels=sfttech).
+What's in here
+--------------
+
+This wiki is for enduser information, tipps and tricks, etc.
+
+Code documentation [is in the repository](https://github.com/SFTtech/openage/tree/master/doc) to avoid outdating.
+
+
+Contact
+-------
+
+For any further questions:
+* ask in Matrix at [#sfttech:matrix.org](https://riot.im/app/#/room/#sfttech:matrix.org)
+* ask in IRC at [freenode.net#sfttech](https://webchat.freenode.net/?channels=sfttech)
