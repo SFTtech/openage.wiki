@@ -6,6 +6,7 @@ Overview
 --------
 
 * [[Contribution ideas|Ideas-for-contributing]]
+* [[Frequently asked Questions|FAQ]]
 
 
 What's in here
