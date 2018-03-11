@@ -51,7 +51,7 @@ TentacleMonster(Unit):
 
 In openage objects do not have IDs and are referenced by the human-readable identifier (also called *fqon*). In this example the identifier is `TentacleMonster`. `TentacleMonster` inherits values from another object `Unit` which is written in parentheses. 
 
-The two indented key-value pairs (called *members* in nyan) are the attributes of our object. A member called `name` with a text value `"Splorsch"` and the member `hp` with an integer value of `2000`. An object can have an unlimited number of members. Members support several primitive types such as text, integers, floats, boolean values, file references, sets, ordered sets and dicts. They can also reference other nyan objects.
+The two indented key-value pairs (called *members* in nyan) are the attributes of our object. A member called `name` with a text value `"Splortsch"` and the member `hp` with an integer value of `2000`. An object can have an unlimited number of members. Members support several primitive types such as text, integers, floats, boolean values, file references, sets, ordered sets and dicts. They can also reference other nyan objects.
 
 ## Patches
 
