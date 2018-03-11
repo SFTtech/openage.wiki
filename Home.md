@@ -7,6 +7,7 @@ Overview
 
 * [[Contribution ideas|Ideas-for-contributing]]
 * [[Frequently asked Questions|FAQ]]
+* [[Quickstart Guide|Quickstart Guide for AoE2 modders]]
 
 
 What's in here
