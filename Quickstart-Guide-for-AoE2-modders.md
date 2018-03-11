@@ -87,8 +87,8 @@ As we have established before, nyan only defines our data and handling has to be
 
 Things that are tracked by the engine include:
 
-* *Current HP*: The engine keeps track of the current HP of a unit. In nyan we would only define the maximum HP.
-* *Ownership*: Who owns a specific unit or object is saved in the engine's own database. Change of ownership, e.g. through conversion, is also decided by the engine.
-* *Patch History*: The engine knows when and how often a patch was applied to a specific unit or which of the units are patched. It can also revert a patch if necessary. nyan only knows the contents of a patch and the potential targets.
+* **Current HP**: The engine keeps track of the current HP of a unit. In nyan we would only define the maximum HP.
+* **Ownership**: Who owns a specific unit or object is saved in the engine's own database. Change of ownership, e.g. through conversion, is also decided by the engine.
+* **Patch History**: The engine knows when and how often a patch was applied to a specific unit or which of the units are patched. It can also revert a patch if necessary. nyan only knows the contents of a patch and the potential targets.
 
 Even though nyan only defines data, that doesn't mean you have to program the behaviour for every new unit by yourself. The engine provides standard functionality for units, buildings, techs and abilities. For example, a new object that inherits from `Unit()` in nyan will be treated like every other unit by the engine. Specifics for standard behaviour is discussed in the more detailed guides (coming soon). If you want your units to do something slightly different than what is defined in the engine, you can usually utiize the Scripting API. Of course, you can also suggest new gamelogic features to us or implement them yourself so they will become available for everyone that uses the engine.
