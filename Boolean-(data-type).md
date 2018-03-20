@@ -48,7 +48,7 @@ Ram():
     convertible = false
 
 Conformity<Ram>():
-    convertible &= true
+    convertible |= true
 ```
 
-If **either** the given **or** the original value are `true` the resulting value will be `true`. Only if both values were `false`, the new value will also be `false`.
+If **at least one** of the two values is `true` - i.e. the given value, the original value or both -, the resulting value will be `true`. Only if both values are `false`, the new value will also be `false`.
