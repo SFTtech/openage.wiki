@@ -1,6 +1,6 @@
 # Orderes Sets
 
-Ordered sets are one of the complex data types supported by nyan. An ordered set behaves like a set, but also stores the order in which the values where put in. This is useful for those cases where a **guaranteed** order is important, e.g. for the application of patches and inheriting objects.
+Ordered sets are one of the complex data types supported by nyan. An ordered set behaves like a set, but also stores the order in which the values where put in. This is useful for those cases where a **guaranteed order** is important, e.g. for the application of patches and inheriting objects.
 
 ## Syntax
 
