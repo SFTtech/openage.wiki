@@ -3,6 +3,7 @@
 
 **Modding**
 * **[[Quickstart Guide|Quickstart Guide for AoE2 modders]]**
+* [[Getting Started (TODO)]]
 * Data Types
   * [[Objects (TODO)]]
   * [[Patches (TODO)]]
@@ -15,6 +16,8 @@
     * [[Set|Set (data type)]]
     * [[Orderedset|Orderedset (data type)]]
     * *[[Dict|Dict (data type)]]*
+* [[Inheritance (TODO)]]
+* [[Patching (TODO)]]
 
 **Development**
 * [[Contribution ideas|Ideas-for-contributing]]
