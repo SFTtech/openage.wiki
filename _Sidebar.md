@@ -3,15 +3,18 @@
 
 **Modding**
 * **[[Quickstart Guide|Quickstart Guide for AoE2 modders]]**
-* Data types (TODO)
-  * [[Integer|Integer (data type)]]
-  * [[Float|Float (data type)]]
-  * [[Text|Texts (data type)]]
-  * [[File|Files (data type)]]
-  * [[Boolean|Boolean (data type)]]
-  * [[Set|Set (data type)]]
-  * [[Orderedset|Orderedset (data type)]]
-  * *[[Dict|Dict (data type)]]*
+* Data Types
+  * [[Objects (TODO)]]
+  * [[Patches (TODO)]]
+  * [[Member types (TODO)]]
+    * [[Integer|Integer (data type)]]
+    * [[Float|Float (data type)]]
+    * [[Text|Texts (data type)]]
+    * [[File|Files (data type)]]
+    * [[Boolean|Boolean (data type)]]
+    * [[Set|Set (data type)]]
+    * [[Orderedset|Orderedset (data type)]]
+    * *[[Dict|Dict (data type)]]*
 
 **Development**
 * [[Contribution ideas|Ideas-for-contributing]]
