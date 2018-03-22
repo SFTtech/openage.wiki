@@ -5,15 +5,9 @@ Floats are one of the primitive data types supported by nyan. They are used for 
 ## Syntax
 
 ```
-(Abstract)
-positive_float : float
-negative_float : float
-infinite_float : float
-
-(Initialization)
-positive_float = 2.05
-negative_float = -15.234
-infinite_float = inf
+positive_float : float = 2.05
+negative_float : float = -15.234
+infinite_float : float = inf
 ```
 
 ### Example
