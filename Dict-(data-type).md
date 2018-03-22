@@ -1,6 +1,6 @@
 # Dicts
 
-Dicts are one the the complex data types supported by nyan. They are also known as *associative arrays* or *maps* in other programming languages. A dict behaves like a list with the speciality that every inserted value is mapped to a *key*. Any `Nyan::Object` can be used as a key. Referencing a key will return the associated value. Dicts can store an unlimited number of key-value pairs.
+Dicts are one the the complex data types supported by nyan. They are also known as *associative arrays* or *maps* in other programming languages. A dict behaves like a list with the speciality that every inserted value is mapped to a *key*. Any non-abstract `Nyan::Object` can be used as a key. Referencing a key will return the associated value. Dicts can store an unlimited number of key-value pairs.
 
 *Dicts are currently not implemented in nyan.*
 
