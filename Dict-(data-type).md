@@ -7,11 +7,7 @@ Dicts are one the the complex data types supported by nyan. They are also known 
 ## Syntax
 
 ```
-(Abstract)
-dict_name : dict(keyType, valueType)
-
-(Initialization)
-dict_name = {Key1: value1, Key2: value2, ..}
+dict_name : dict(keyType, valueType) = {Key1: value1, Key2: value2, ..}
 ```
 
 The contents of a dict are surrounded by curly brackets (`{}`). A key and its associated value are separated by a colon (':'). Each key-value pair is seperated by a comma (`,`).
