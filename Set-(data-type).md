@@ -5,11 +5,7 @@ Sets are one of the complex data types supported by nyan. A set is a collection 
 ## Syntax
 
 ```
-(Abstract)
-set_name : set(type)
-
-(Initialization)
-set_name = {value1, value2, ..}
+set_name : set(type) = {value1, value2, ..}
 ```
 
 The contents of a set are surrounded by curly brackets (`{}`). Each value is seperated by a comma (`,`).
