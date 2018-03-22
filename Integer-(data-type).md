@@ -5,15 +5,10 @@ Integers are one of the primitive data types supported by nyan. They can be posi
 ## Syntax
 
 ```
-(Abstract)
-positive_number : int
-negative_number : int
-infinite : int
-
 (Initialization)
-positive_number = 1
-negative_number = -5
-infinite = inf
+positive_number : int = 1
+negative_number : int = -5
+infinite : int = inf
 ```
 
 ### Example
