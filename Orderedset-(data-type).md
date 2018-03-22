@@ -5,11 +5,7 @@ Ordered sets are one of the complex data types supported by nyan. An ordered set
 ## Syntax
 
 ```
-(Abstract)
-oset_name : orderedset(type)
-
-(Initialization)
-oset_name = o{value1, value2, ..}
+oset_name : orderedset(type) = o{value1, value2, ..}
 ```
 
 The contents of an ordered set are surrounded by curly brackets with an `o` in the front (`o{}`). Each value is seperated by a comma (`,`).
