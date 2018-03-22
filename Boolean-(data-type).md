@@ -5,7 +5,6 @@ Boolean values are one of the primitive data types supported by nyan. A boolean 
 ## Syntax
 
 ```
-(Abstract)
 decision : bool = true
 ```
 
