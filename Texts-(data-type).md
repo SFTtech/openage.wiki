@@ -5,11 +5,7 @@ The String type, called `text`, is one of the primitive data types supported by 
 ## Syntax
 
 ```
-(Abstract)
-string : text
-
-(Initialization)
-string = "Hello, World!"
+string : text = "Hello, World!"
 ```
 
 Characters of the text type are surrounded by quatation marks (`""`). Texts can contain non-ASCII characters.
