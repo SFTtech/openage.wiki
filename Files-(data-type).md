@@ -5,11 +5,7 @@ Files are one of the primitive types supported by nyan. A file holds a file desc
 ## Syntax
 
 ```
-(Abstract)
-sample_file : file
-
-(Initialization)
-sample_file = "./folder1/sample.png"
+sample_file : file = "./folder1/sample.png"
 ```
 
 The `file` data typpe uses the same syntax as the `text` type. The path is surrounded by quotation marks (`""`) and uses the UNIX-like notation of a forward slash (`/`) for path separators. 
