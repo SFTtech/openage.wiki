@@ -17,7 +17,7 @@
     * [[Orderedset|Orderedset (data type)]]
     * *[[Dict|Dict (data type)]]*
 * [[Inheritance (TODO)]]
-* [[Patching (TODO)]]
+* [[Namespaces]]
 
 **Development**
 * [[Contribution ideas|Ideas-for-contributing]]
