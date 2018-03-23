@@ -5,7 +5,7 @@
 * **[[Quickstart Guide|Quickstart Guide for AoE2 modders]]**
 * [[Getting Started (TODO)]]
 * Data Types
-  * [[Objects]]
+  * [[Objects (TODO)|Objects]]
   * [[Patches (TODO)]]
   * [[Member types (TODO)]]
     * [[Integer|Integer (data type)]]
