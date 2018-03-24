@@ -15,5 +15,5 @@
 | Type        | Notation                   | Explanation
 |-------------|----------------------------|-------------
 | Set         | `set(type)`                | Stores a set of values with a specific type 
-| Ordered Set | `orderedset(type)`         | Stores a set of values with a specific type **and** stores the order they were inserted
+| Ordered Set | `orderedset(type)`         | Stores a set of values with a specific type and stores the order they were inserted
 | Dict        | `dict(keyType, valueType)` | Stores key-value pairs with a specific type of key and a specific type of values
