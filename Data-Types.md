@@ -4,7 +4,7 @@
 
 | Type         | Notation  | Explanation
 |--------------|-----------|--------------------------
-| [Integer](Integer-data-type)       | `int`     | Positive, negative or infinite integer numbers
+| [Integer](Integer-(data-type))       | `int`     | Positive, negative or infinite integer numbers
 | Float        | `float`   | Positive, negative or infinite floating point numbers
 | Text         | `text`    | Strings and characters
 | File         | `file`    | File paths
