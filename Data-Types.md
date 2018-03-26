@@ -14,9 +14,9 @@
 
 | Type                                  | Notation                   | Explanation
 |---------------------------------------|----------------------------|-------------
+| [Nyan::Object](Objects)               | -                          | Stores a non-abstract nyan object
 | [Set](Set-(data-type))                | `set(type)`                | Stores a set of values with a specific type 
 | [Ordered Set](Orderedset-(data-type)) | `orderedset(type)`         | Stores a set of values with a specific type and stores the order they were inserted
 | [Dict](Dict-(data-type))\*            | `dict(keyType, valueType)` | Stores key-value pairs with a specific type of key and a specific type of values
-| [Nyan::Object](Objects)               | -                          | Stores a non-abstract nyan object
 
 \* Dicts are currently not implemented.
