@@ -7,14 +7,6 @@
 * [[Objects]]
 * [[Patches (TODO)]]
 * [[Data Types|Data Types]]
-  * [[Integer|Integer (data type)]]
-  * [[Float|Float (data type)]]
-  * [[Text|Texts (data type)]]
-  * [[File|Files (data type)]]
-  * [[Boolean|Boolean (data type)]]
-  * [[Set|Set (data type)]]
-  * [[Orderedset|Orderedset (data type)]]
-  * *[[Dict|Dict (data type)]]*
 * [[Namespaces]]
 
 **Development**
