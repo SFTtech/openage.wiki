@@ -1,5 +1,7 @@
 # Data Types
 
+Click on a link to view further examples and explanations about a data type.
+
 ## Primitive Types
 
 | Type                                  | Notation  | Explanation
