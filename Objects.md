@@ -37,7 +37,7 @@ ChildObject(BaseObject):
     child_member : float = 12.65
 ```
 
-By inheriting `ChildObject(..)` automatically aquires the members `parent_member` and `other_member`. It also defines its own member `child_member` which is independent of `BaseObject()`. By definition, `ChildObject` is also of type `BaseObject`. Without inheritance, the objects' declaration would look like this:
+By inheriting `ChildObject` automatically aquires the members `parent_member` and `other_member`. It also defines its own member `child_member` which is independent of `BaseObject`. By definition, `ChildObject` is also of type `BaseObject`. Without inheritance, the objects' declaration would look like this:
 
 ```
 BaseObject():
@@ -50,7 +50,7 @@ ChildObject():
     child_member : float = 12.65
 ```
 
-Clearly this is inefficient because we define the same members twice. We would also have to make every change to `parent_member` in both `BaseObject()` and `ChildObject(..)`.
+Clearly this is inefficient because we define the same members twice. We would also have to make every change to `parent_member` in both `BaseObject` and `ChildObject`.
 
 ### Changing members while inheriting
 
@@ -68,7 +68,7 @@ ChildObject(BaseObject):
     child_member : float = 12.65
 ```
 
-In the above example the value of the member `name` is changed to `Lukas` by the child object. Because type changes are not allowed for inheritance the reassignment of `name` does not need to specify it. Doing so will result in a error. `parent_member` is also a member of `ChildObject` and keeps the value `2` from the declaration in the parent. `child_member` is first declared in `ChildObject(..)` and is therefore required to specify the type.
+In the above example the value of the member `name` is changed to `Lukas` by the child object. Because type changes are not allowed for inheritance the reassignment of `name` does not need to specify it. Doing so will result in a error. `parent_member` is also a member of `ChildObject` and keeps the value `2` from the declaration in the parent. `child_member` is first declared in `ChildObject` and is therefore required to specify the type.
 
 ```
 BaseObject():
@@ -76,13 +76,13 @@ BaseObject():
     parent_member : int = 2
 
 ChildObject(BaseObject):
-    # Reassigns a new value to the member "name"
+    # Adds the value to the member "parent_member"
     parent_member += 5
 
     child_member : float = 12.65
 ```
 
-In this example `parent_member` is not reassigned, but changed by using the `+=` operator. The value of `parent_member` in `ChildObject(..)` is now `7`, while it is still `2` in `BaseObject()`. The available operations for each type can be found in the chapter [Data Types](Data-Types).
+In this example `parent_member` is not reassigned, but changed by using the `+=` operator. The value of `parent_member` in `ChildObject` is now `7`, while it is still `2` in `BaseObject`. The available operations for each type can be found in the chapter [Data Types](Data-Types).
 
 ### Multiple Inheritance
 
@@ -101,7 +101,7 @@ ChildObject(BaseObject, DifferentObject):
     child_member : float = 12.65
 ```
 
-The names of the parents are separated by a comma (`,`) in the declaration of `ChildObject(..)`. `ChildObject(..)` has four members. The members `parent_member` and `other_member` are gained from the parent `BaseObject()`. `different_member` is aquired from `DifferentObject()`. There is also `child_member` which is first declared in `ChildObject(..)` and not inherited. Because of the rules of transitivity `ChildObject(..)` is also of type `BaseObject()` and `DifferentObject()`.
+The names of the parents are separated by a comma (`,`) in the declaration of `ChildObject`. `ChildObject` has four members. The members `parent_member` and `other_member` are gained from the parent `BaseObject`. `different_member` is aquired from `DifferentObject`. There is also `child_member` which is first declared in `ChildObject` and not inherited. Because of the rules of transitivity `ChildObject` is also of type `BaseObject` and `DifferentObject`.
 
 Multiple inheritance can create the problem of naming ambiguities. They can occur when multiple parents define a member with the same name. An example is shown below.
 
@@ -126,7 +126,7 @@ Mixed(Intermediate0, Intermediate1, Independent):
     property += 5
 ```
 
-Here the intended origin of both `setting` and `property` in `MixedObject(..)` is unclear. For example, the result for `setting` could be `4` (origin: `Intermediate0`), `3` (origin: `Intermediate1`) or `103` (origin: `Independent`). To resolve this conflict, one has to specify the intended parent in front of the member name, for example `Independent.setting`.
+Here the intended origin of both `setting` and `property` in `MixedObject` is unclear. For example, the result for `setting` could be `4` (origin: `Intermediate0`), `3` (origin: `Intermediate1`) or `103` (origin: `Independent`). To resolve this conflict, one has to specify the intended parent in front of the member name, for example `Independent.setting`.
 
 ```
 
@@ -159,11 +159,18 @@ A special variation of a normal nyan object is the *patch*. Patches are used to 
 
 ## Abstract Objects
 
-An object is called *abstract* when one of its members was not assigned a value. Abstract objects cannot be assigned as values to a member (but can be set as types). The values have to be specified by a derived object.
+An object is called *abstract* when one of its members was not assigned a value. Abstract objects cannot be assigned as values to a member (but can be set as types). The values have to be specified by a child object.
 
-From a non-technical viewpoint, abstract objects are templates for the game entities players eventually interact with. An example is the abstract object `Unit()` used in the openage engine. For example, `Unit()` contains the members `hp` and `name`, but does not define values for them. That way we can guarantee that an ingame object derived from `Unit()` always provides the members `hp` and `name` and has also assigned values for them.
+From a non-technical viewpoint, abstract objects are templates for the game entities players eventually interact with. An example is the abstract object `Unit` used in the openage engine. For example, `Unit` contains the members `hp` and `name`, but does not define values for them. That way one can guarantee that an ingame object derived from `Unit` always provides the members `hp` and `name` and has also assigned values for them.
  
 ## Nested Objects
 
+Objects can also be defined within another object. The inner one is a nested object, and can contain nested objects itself. The purpose of nested objects is to allow further grouping. In openage they are useful for specifying abiltiies and boni of units. Nested objects are allowed to have their own members and inherit from other objects. The name of a nested object is a combination of the name of its parent and the nested object name.
 
+```
+Rainbow(): # top-level object
+    Goldpot(): # nested object
+        amount : int = 9001
+```
 
+In this example `Goldpot` is a nested object of `Rainbow`. The member `amount` belongs to the nested object.
