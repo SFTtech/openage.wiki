@@ -15,7 +15,6 @@
   * [[Set|Set (data type)]]
   * [[Orderedset|Orderedset (data type)]]
   * *[[Dict|Dict (data type)]]*
-* [[Inheritance (TODO)]]
 * [[Namespaces]]
 
 **Development**
