@@ -24,6 +24,18 @@ The text `name` has the value `Spearman`.
 
 ## Operators
 
+### (Re-)Assignment '='
+
+```
+Unit():
+    name : text = "Unit"
+
+Archer(Unit):
+    name = "Archer"
+```
+
+Overwrites the old value with a new one.
+
 ### Appending a string '+='
 
 ```
