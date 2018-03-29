@@ -28,6 +28,18 @@ The dict `cost` has two entries: `Wood: 20` and `Gold: 45`. The first entry uses
 
 ## Operators
 
+### (Re-)Assignment '='
+
+```
+Unit():
+    cost : dict(Resource, int)
+
+Archer(Unit):
+    cost = {Wood: 20, Gold: 45}
+```
+
+Overwrites the old value with a new one.
+
 ### Addition '+='
 
 ```
