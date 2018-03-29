@@ -24,6 +24,18 @@ The float `speed` has a value of `2.03`.
 
 ## Operators
 
+### (Re-)Assignment '='
+
+```
+Unit():
+    speed : float = 1.0
+
+Archer(Unit):
+    speed = 0.9
+```
+
+Overwrites the old value with a new one.
+
 ### Addition '+='
 
 ```
