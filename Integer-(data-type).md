@@ -24,6 +24,18 @@ The integer `hp` has a value of `45`.
 
 ## Operators
 
+### (Re-)Assignment '='
+
+```
+Unit():
+    hp : int = 10
+
+Archer(Unit):
+    hp = 40
+```
+
+Overwrites the old value with a new one.
+
 ### Addition '+='
 
 ```
