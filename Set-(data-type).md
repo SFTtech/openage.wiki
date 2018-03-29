@@ -26,6 +26,18 @@ The set `creates` has two entries: `Militia` and `Spearman`. Values inserted int
 
 ## Operators
 
+### (Re-)Assignment '='
+
+```
+Building():
+    creates : set(Unit)
+
+Barracks(Building):
+    creates = {Militia, Spearman}
+```
+
+Overwrites the old value with a new one.
+
 ### Appending values '+='
 
 ```
