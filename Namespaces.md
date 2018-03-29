@@ -123,10 +123,10 @@ spearmod
    |--spearman.nyan
       ...
 
-import ageofempires2.units.spearman as spearman
+import ageofempires2.units.spearman as basegame
 
-# 'spearman' is an alias for the whole namespace
-SuperSpearman(spearman.Spearman):
+# 'basegame' is an alias for namespace 'ageofempires2.units.spearman'
+SuperSpearman(basegame.Spearman):
     hp += 20
     speed += 0.5
     ...
