@@ -47,6 +47,18 @@ p_armor = 0
 
 ## Operators
 
+### (Re-)Assignment '='
+
+```
+Tech():
+    updates : orderedset(Patch)
+
+ArmorTech(Tech):
+    updates = o{ResetArmor, PierceArmor}
+```
+
+Overwrites the old value with a new one.
+
 ### Appending values '+='
 
 ```
