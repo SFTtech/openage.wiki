@@ -25,6 +25,18 @@ The boolean value `convertible` of the object `Spearman` has the value `true`, w
 
 ## Operators
 
+### (Re-)Assignment '='
+
+```
+Unit():
+    convertible : bool = false
+
+Archer(Unit):
+    convertible = true
+```
+
+Overwrites the old value with a new one.
+
 ### Logical AND '&='
 
 ```
