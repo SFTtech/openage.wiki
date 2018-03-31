@@ -16,7 +16,7 @@ PatchName<TargetObject>():
 
 The above example shows the declaration of a patch. Patches always have exactly one target denoted in angled brackets (`<>`). The target indicates the type of object that can be changed by the patch. Target objects may be abstract.
 
-Patches themselves are only allowed to change existing members of an object, not to introduce new ones. However, they can add new parents to an object which leads to the parent members being added to the object. This is discussed in section [Adding inheritance](##Adding-inheritance).
+Patches themselves are only allowed to change existing members of an object, not to introduce new ones. However, they can add new parents to an object which leads to the parent members being added to the object. This is discussed in section [Adding inheritance](#adding-inheritance).
 
 Apart from having to specify a target and the lacking ability to introduce new members directly, patches have the same characteristics as normal objects. This includes the ability to inherit from other patches. When a parent of a patch already specified a target, the derived patch is not allowed to change it. All children of a patch will implicitly affect the same patch target.
 
