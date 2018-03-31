@@ -5,7 +5,7 @@
 * **[[Quickstart Guide|Quickstart Guide for AoE2 modders]]**
 * [[Getting Started (TODO)]]
 * [[Objects]]
-* [[Patches (TODO)]]
+* [[Patches]]
 * [[Data Types|Data Types]]
 * [[Namespaces]]
 
