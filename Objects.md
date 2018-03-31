@@ -155,7 +155,7 @@ The above example is only one of the possible solutions. `Intermediate0.setting`
 
 ## Patches
 
-A special variation of a normal nyan object is the *patch*. Patches are used to change member values of an object or add additional members. Patches are discussed in detail in the chapter [Patches](Patches).
+A special variation of a normal nyan object is the *patch*. Patches are used to change member values of an object or add additional members. They are discussed in detail in the chapter [Patches](Patches).
 
 ## Abstract Objects
 
