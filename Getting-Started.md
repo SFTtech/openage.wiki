@@ -22,16 +22,16 @@ Modders coming from AoE2 should read our [Quickstart Guide](Quickstart-Guide-for
 
 The *General* section provides you with the basic language concepts of nyan. This is a must-read, if you plan on writing large-scale mods.
 
-1. [Objects](Objects)
-   1.1 [Inheritance](https://github.com/SFTtech/openage/wiki/Objects#inheritance)
-   1.2 [Abstract Objects](https://github.com/SFTtech/openage/wiki/Objects#abstract-objects)
-   1.3 [Nested Objects](https://github.com/SFTtech/openage/wiki/Objects#nested-objects)
-2. [Patches](Patches)
-   2.1 [Patch Application](https://github.com/SFTtech/openage/wiki/Patches#applying-a-patch)
-   2.2 [Patching a Patch](https://github.com/SFTtech/openage/wiki/Patches#patching-a-patch)
-   2.3 [Patching Inheritance](https://github.com/SFTtech/openage/wiki/Patches#adding-inheritance)
-3. [Data Types](Data-Types)
-4. [Namespaces](Namespaces)
+* [Objects](Objects)
+  * [Inheritance](https://github.com/SFTtech/openage/wiki/Objects#inheritance)
+  * [Abstract Objects](https://github.com/SFTtech/openage/wiki/Objects#abstract-objects)
+  * [Nested Objects](https://github.com/SFTtech/openage/wiki/Objects#nested-objects)
+* [Patches](Patches)
+  * [Patch Application](https://github.com/SFTtech/openage/wiki/Patches#applying-a-patch)
+  * [Patching a Patch](https://github.com/SFTtech/openage/wiki/Patches#patching-a-patch)
+  * [Patching Inheritance](https://github.com/SFTtech/openage/wiki/Patches#adding-inheritance)
+* [Data Types](Data-Types)
+* [Namespaces](Namespaces)
 
 In the *API* section, we explain how core functionality of the engine can be accessed by your mods. These tutorials will explain how to create new units, buildings, abilities, techs and more. Furthermore, you will learn how to make the game register your mod and apply your changes.
 
