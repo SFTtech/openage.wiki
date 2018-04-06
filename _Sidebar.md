@@ -4,7 +4,7 @@
 **Modding**
 * Data Modding
   * **[[Quickstart Guide|Quickstart Guide for AoE2 modders]]**
-  * [[Getting Started (TODO)]]
+  * [[Getting Started]]
   * [[Objects]]
   * [[Patches]]
   * [[Data Types|Data Types]]
