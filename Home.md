@@ -9,7 +9,13 @@ Overview
 * [[Frequently asked Questions|FAQ]]
 
 ## Modding
-* [[Quickstart Guide|Quickstart Guide for AoE2 modders]]
+* **[[Quickstart Guide|Quickstart Guide for AoE2 modders]]**
+* [[Getting Started]]
+* General
+  * [[Objects]]
+  * [[Patches]]
+  * [[Data Types]]
+  * [[Namespaces]]
 
 
 What's in here
