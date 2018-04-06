@@ -18,6 +18,8 @@ nyan is only used for the *definition* and *composition* of game data. Everythin
 
 ## Contents
 
+Modders coming from AoE2 should read our [Quickstart Guide](Quickstart-Guide-for-AoE2-modders).
+
 The *General* section provides you with the basic language concepts of nyan. This is a must-read, if you plan on writing large-scale mods.
 
 1. Objects
