@@ -93,7 +93,6 @@ japaneseunitsmod
 # namespace: japaneseunitsmod.units.spearman
 
 # Different spearman
-
 Spearman():
     hp = 50
     speed = 1.5
