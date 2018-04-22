@@ -67,7 +67,7 @@ SuperSpearman(ageofempires2.units.spearman.Spearman):
 
 `SuperSpearman` inherits from `Spearman` in another mod. In this case the mod is the Age of Empires 2 base game, but user mods can also reference each other.
 
-Because an fqon must be unique, objects in the same namespace must not have the same object name. However, object names are allowed to repeat.
+Because an fqon must be unique, objects in the same namespace must not have the same object name. However, objects in different namespaces are allowed to share the same object name.
 
 ```
 ageofempires2
