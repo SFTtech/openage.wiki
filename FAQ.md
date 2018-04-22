@@ -45,3 +45,9 @@ If you plan on selling physical copies of your game, make sure to include the GP
 ### I want to use DRM to protect the game I made. Is that allowed?
 
 In theory you could use DRM, but it would be pointless since you would need to publish the code for your copy protection too. People will just strip the DRM from your program. Save the time you need for implementing copy protection and instead make a game that everybody wants to buy.
+
+## Misc
+
+### How do I correctly spell the project name?
+
+The official spelling is "openage" in all lowercase. We've seen many variations floating around (Openage, OpenAge, openAGE, Open Age, 0penage, etc.) and really don't mind how you spell it. However, the spellings "Open Age/OpenAge" are already taken by an organization in the UK that provides activities for elderly people. They shouldn't be used if you want to avoid confusion.
