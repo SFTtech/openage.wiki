@@ -99,7 +99,7 @@ DebuffPatch<DebuffAttack>(Tech):
     attack += 2
 ```
 
-In a naive approach, some might expect the member of `DebuffAttack` to be `attack += 1` after applying `DebuffPatch`. However, this would be wrong. The patch only changes the value, it does **not** touch the operator. Therefore, the member will be patched to `attack -= 3` by `DebuffPatch`. Changing the operator requires an additional `@` symbol. Using `@` overwrites both the operator and the value with the .
+In a naive approach, some might expect the member of `DebuffAttack` to be `attack += 1` after applying `DebuffPatch`. However, this would be wrong. The patch only changes the value, it does **not** touch the operator. Therefore, the member will be patched to `attack -= 3` by `DebuffPatch`. Changing the operator requires an additional `@` symbol. Using `@` overwrites both the operator and the value.
 
 ```
 DebuffAttack<Unit>():
