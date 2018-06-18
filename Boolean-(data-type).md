@@ -1,11 +1,11 @@
 # Boolean
 
-Boolean values are one of the primitive data types supported by nyan. A boolean can only be one of two possible values: `true` or `false`.
+Boolean values are one of the primitive data types supported by nyan. A boolean can only be one of two possible values: `True` or `False`.
 
 ## Syntax
 
 ```
-decision : bool = true
+decision : bool = True
 ```
 
 ### Example
@@ -15,13 +15,13 @@ Unit():
     convertible : bool
 
 Spearman(Unit):
-    convertible = true
+    convertible = True
 
 Ram(Unit):
-    convertible = false
+    convertible = False
 ```
 
-The boolean value `convertible` of the object `Spearman` has the value `true`, while the boolean `convertible` of the object `Ram` has the value `false`.
+The boolean value `convertible` of the object `Spearman` has the value `True`, while the boolean `convertible` of the object `Ram` has the value `False`.
 
 ## Operators
 
@@ -29,10 +29,10 @@ The boolean value `convertible` of the object `Spearman` has the value `true`, w
 
 ```
 Unit():
-    convertible : bool = false
+    convertible : bool = False
 
 Archer(Unit):
-    convertible = true
+    convertible = True
 ```
 
 Overwrites the old value with a new one.
@@ -41,22 +41,22 @@ Overwrites the old value with a new one.
 
 ```
 Ram():
-    convertible = false
+    convertible = False
 
 Conformity<Ram>():
-    convertible &= true
+    convertible &= True
 ```
 
-If **both** the given and the original value are `true` the resulting value will also be `true`, else the new value will be `false`.
+If **both** the given and the original value are `True`, the resulting value will also be `True`, else the new value will be `False`.
 
 ### Logical OR '|='
 
 ```
 Ram():
-    convertible = false
+    convertible = False
 
 Conformity<Ram>():
-    convertible |= true
+    convertible |= True
 ```
 
-If **at least one** of the two values is `true` - i.e. the given value, the original value or both -, the resulting value will be `true`. Only if both values are `false`, the new value will also be `false`.
+If **at least one** of the two values is `True` - i.e. the given value, the original value or both -, the resulting value will be `True`. Only if both values are `False`, the new value will also be `False`.
