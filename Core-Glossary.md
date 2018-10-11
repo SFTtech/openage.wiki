@@ -1,1 +1,74 @@
 # Core Glossary
+
+## How to read this document
+
+Our *core glossary* should give a brief overview on the components of our engine and how we plan to implement them. The descriptions are short on purpose. For more info, consult the [docs](https://github.com/SFTtech/openage/tree/master/doc) or join our [developer chat](https://riot.im/app/#/room/#sfttech:matrix.org).
+
+Every component is marked with a status which shows how far it has progressed so far.
+
+* **Planning:** The feature is planned, but we have yet to decide what design pattern we are going to use.
+* **Design:** In this phase, the design pattern for our component has been chosen and we are discussing how it will be integrated into the engine.
+* **Under Construction:** We are implementing the feature right now.
+* **Testing:** The main implementation is done and we are getting rid of leftover bugs.
+* **Finished:** Our component is fully functional and ready to be used. However, further improvements are always welcome.
+
+Sometimes there is a **Responsible** field, which lists the people from our team who are actively working on the component. If you are new and would like to participate, feel free to ping them in the developer chat.
+
+## Gamedata Handling
+
+Everything concerning the data used for gameplay, including graphics, sounds, unit stats, scripts and interface elements.
+
+### Runtime Database
+
+**Status:** *Finished*
+
+**Responsible:** *jj*
+
+The runtime gamedata is handled by [nyan](https://github.com/SFTtech/nyan), a typesafe hierarchical key-value database with inheritance and dynamic patching. During a game, nyan takes care of the objects in the game world as well as unit upgrades and updates. nyan is maintained by us and is written specifically for RTS games like Age of Empires 2.
+
+**Further Reading**
+
+* [Overview of nyan in openage (blogpost)](https://blog.openage.sft.mx/t0-nyan-api-integration.html)
+
+### Data Description Language
+
+**Status:** *Finished*
+
+**Responsible:** *jj*
+
+Definition data for units, buildings, techs, etc. is written in the [nyan](https://github.com/SFTtech/nyan) description language. The nyan language is *object-oriented*, *human-readable*, allows *inheritence* and easy modification of existing objects through a mechanism that is called *patching*. The main focus is *readability* and *moddability*.
+
+**Further Reading**
+
+* [nyan language - Quickstart Guide](Quickstart-Guide-for-AoE2-modders)
+* [nyan language specification (could be outdated!)](https://github.com/SFTtech/nyan/blob/master/doc/nyan.md)
+
+### Data Modding API
+
+**Status:** *Design*
+
+**Responsible:** *heinezen*
+
+The interface that exposes engine features to modders and game developers. Our API consists of several [nyan](https://github.com/SFTtech/nyan) objects for which the engine defines specific behavior. The API is an [entity-component-system](https://en.wikipedia.org/wiki/Entity%E2%80%93component%E2%80%93system) with generic unit objects (`GameEntity`) that are defined through *abilities* and *boni* objects.
+
+**Further Reading**
+
+* [nyan API draft](https://github.com/SFTtech/openage/pull/1021)
+* [Description of the API draft (blogpost)](https://blog.openage.sft.mx/d0-openage-modding-api-introduction.html)
+
+## Renderer
+
+## Game Simulation
+
+### Pathfinding
+
+**Status:** *Planning*
+
+We plan to adopt a pathfinder based on flow-fields to better deal with a high number of units.
+
+**Further Reading**
+
+* [Discussion about new pathfinding and grouping](https://github.com/SFTtech/openage/issues/366)
+* [Crowd Pathfinding and Steering Using Flow Field Tiles](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Steering_Using_Flow_Field_Tiles.pdf)
+
+## Networking
