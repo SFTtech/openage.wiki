@@ -11,4 +11,5 @@
   * [[Namespaces]]
 
 **Development**
+* [[Core Glossary]]
 * [[Contribution ideas|Ideas-for-contributing]]
