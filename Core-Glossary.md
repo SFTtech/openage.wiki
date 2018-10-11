@@ -6,7 +6,7 @@ Our *core glossary* should give a brief overview on the components of our engine
 
 Every component is marked with a status which shows how far it has progressed so far.
 
-* **Planning:** The feature is planned, but we have yet to decide what design pattern we are going to use.
+* **Planned:** The feature is planned, but we have yet to decide what design pattern we are going to use.
 * **Design:** In this phase, the design pattern for our component has been chosen and we are discussing how it will be integrated into the engine.
 * **Under Construction:** We are implementing the feature right now.
 * **Testing:** The main implementation is done and we are getting rid of leftover bugs.
@@ -62,7 +62,7 @@ The interface that exposes engine features to modders and game developers. Our A
 
 ### Pathfinding
 
-**Status:** *Planning*
+**Status:** *Planned*
 
 We plan to adopt a pathfinder based on flow-fields to better deal with a high number of units.
 
