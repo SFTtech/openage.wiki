@@ -73,6 +73,25 @@ The interface that exposes engine features to modders and game developers. Our A
 * [nyan API draft](https://github.com/SFTtech/openage/pull/1021)
 * [Description of the API draft (blogpost)](https://blog.openage.sft.mx/d0-openage-modding-api-introduction.html)
 
+### Data Conversion
+
+**Status:** *Design*
+
+**Responsible:** *mic-e*, *jj*
+
+The data files of Genie Engine games have to be parsed and converted into a format that our modding API understands. Converted data is stored in several open formats, depending on the type of asset.
+
+* **Ingame object stats, interface elements:** `.nyan` files
+* **Graphical assets:** `.png` files for sprite sheets and a `.sprite` format for animation data (e.g. frame delay)
+* **Sounds:** `.opus` files
+* **Random Map Scripts:** openage python API scripts
+
+**Further Reading**
+
+* [Sprite definition format (discussion)](https://github.com/SFTtech/openage/issues/965)
+* [Integrating nyan (discussion)](https://github.com/SFTtech/openage/issues/734)
+* [Scripting API (discussion)](https://github.com/SFTtech/openage/issues/735)
+
 ## Renderer
 
 The graphics subsystem is implemented in two levels. The first level is an abstraction over graphics APIs (OpenGL, Vulkan) and provides generic shader execution methods. The second level uses the first to draw openage-specific graphics, i.e. the actual world, units, etc.
