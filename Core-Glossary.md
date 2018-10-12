@@ -64,6 +64,32 @@ The interface that exposes engine features to modders and game developers. Our A
 
 ## Renderer
 
+The graphics subsystem is implemented in two levels. The first level is an abstraction over graphics APIs (OpenGL, Vulkan) and provides generic shader execution methods. The second level uses the first to draw openage-specific graphics, i.e. the actual world, units, etc.
+
+### Level 1 Implementation
+
+**Status:** *Finished*
+
+**Responsible:** *Vtec234*
+
+Abstraction over the Graphics APIs OpenGL and Vulkan. The level 1 renderer stage submits resources to be uploaded to the GPU and receives a handle that identifies the uploaded resource. Resources can be added, updated and removed. Currently supported resource types are shader and texture.
+
+### Level 2 Implementation
+
+**Status:** *??*
+
+**Responsible:** *Vtec234*
+
+API that is actually specific to openage, and is threadsafe. The level 2 renderer calls the level 1 renderer and updates it to match the game state. In some documentation this is also called the "presenter".
+
+### Terrain Rendering
+
+**Status:** *??*
+
+**Responsible:** *Vtec234*, *jj*
+
+The engine will support 3D terrain. Terrain textures are painted on the 3D ground and then rendered from the correct camera perspective (dimetric view for AoE2). Drawing the texture is independent from the tiling system.
+
 ## Game Simulation
 
 ### Pathfinding
