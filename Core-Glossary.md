@@ -1,6 +1,7 @@
 # Core Glossary
 
 * [How to read this document](#how-to-read-this-document)
+* [Buildsystem](#buildsystem)
 * [Gamedata Handling](#gamedata-handling)
 * [Renderer](#renderer)
 * [Game Simulation](#game-simulation)
@@ -19,6 +20,16 @@ Every component is marked with a status which shows how far it has progressed so
 * **Finished:** Our component is fully functional and ready to be used. However, further improvements are always welcome.
 
 Sometimes there is a **Responsible** field, which lists the people from our team who are actively working on the component. If you are new and would like to participate, feel free to ping them in the developer chat.
+
+## Buildsystem
+
+### Continuous Integration System
+
+**Status:** *Under Construction*
+
+**Responsible:** *mic-e*, *jj*
+
+Our CI system [kevin](https://github.com/SFTtech/kevin) checks builds and runs tests on the Pull Requests in the repository. Currently, it misses suport for macOS and Windows setups.
 
 ## Gamedata Handling
 
