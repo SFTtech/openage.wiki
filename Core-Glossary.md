@@ -1,5 +1,11 @@
 # Core Glossary
 
+* [How to read this document](#how-to-read-this-document)
+* [Gamedata Handling](#gamedata-handling)
+* [Renderer](#renderer)
+* [Game Simulation](#game-simulation)
+* [Networking](#networking)
+
 ## How to read this document
 
 Our *core glossary* should give a brief overview on the components of our engine and how we plan to implement them. The descriptions are short on purpose. For more info, consult the [docs](https://github.com/SFTtech/openage/tree/master/doc) or join our [developer chat](https://riot.im/app/#/room/#sfttech:matrix.org).
