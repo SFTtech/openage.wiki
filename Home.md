@@ -2,10 +2,11 @@ Welcome!
 
 This [wiki](https://github.com/SFTtech/openage/wiki) should only get content relevant for openage endusers, modders, artists etc.
 
-Overview
+Development
 --------
 
 * [[Contribution ideas|Ideas-for-contributing]]
+* [[Core Glossary|Core-Glossary]]
 * [[Frequently asked Questions|FAQ]]
 
 ## Modding
