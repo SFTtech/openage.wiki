@@ -6,6 +6,7 @@
 * [Renderer](#renderer)
 * [Game Simulation](#game-simulation)
 * [Networking](#networking)
+* [Scripting](#scripting)
 
 ## How to read this document
 
@@ -134,3 +135,35 @@ We plan to adopt a pathfinder based on flow-fields to better deal with a high nu
 * [Crowd Pathfinding and Steering Using Flow Field Tiles](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Steering_Using_Flow_Field_Tiles.pdf)
 
 ## Networking
+
+### Matchmaking and Multiplayer Lobby
+
+**Status:** *Planning*
+
+The [openage masterserver](https://github.com/SFTtech/openage-masterserver) provides matchmaking and serves as a registry point for (public) dedicated servers. It is not required for private and/or LAN matches.
+
+## Scripting
+
+openage is scriptable via Python.
+
+### Cpp-Python Interface
+
+**Status:** *Finished*
+
+**Responsible:** *mic-e*
+
+Exposes C++ functions to Python. Cython is used as glue-code.
+
+**Further Reading**
+
+* [Pyinterface documentation](https://github.com/SFTtech/openage/blob/master/doc/code/pyinterface.md)
+
+### Scripting Modding API
+
+**Status:** *Planning*
+
+Allows modders to create gameplay scripts and change behavior of engine functions. It will probably also be used to setup the UI, for random maps and AI.
+
+**Further Reading**
+
+* [Scripting API (discussion)](https://github.com/SFTtech/openage/issues/735)
