@@ -2,6 +2,7 @@
 
 1. [How to read this document](#how-to-read-this-document)
 2. [Buildsystem](#buildsystem)
+
   2.1 [Continuous Integration System](#continuous-integration-system)
 3. [Gamedata Handling](#gamedata-handling)
 4. [Game Simulation](#game-simulation)
