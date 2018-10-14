@@ -1,12 +1,13 @@
 # Core Glossary
 
-* [How to read this document](#how-to-read-this-document)
-* [Buildsystem](#buildsystem)
-* [Gamedata Handling](#gamedata-handling)
-* [Game Simulation](#game-simulation)
-* [Networking](#networking)
-* [Renderer](#renderer)
-* [Scripting](#scripting)
+1. [How to read this document](#how-to-read-this-document)
+2. [Buildsystem](#buildsystem)
+  2.1 [Continuous Integration System](#continuous-integration-system)
+3. [Gamedata Handling](#gamedata-handling)
+4. [Game Simulation](#game-simulation)
+5. [Networking](#networking)
+6. [Renderer](#renderer)
+7. [Scripting](#scripting)
 
 ## How to read this document
 
