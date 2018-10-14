@@ -3,9 +3,9 @@
 * [How to read this document](#how-to-read-this-document)
 * [Buildsystem](#buildsystem)
 * [Gamedata Handling](#gamedata-handling)
-* [Renderer](#renderer)
 * [Game Simulation](#game-simulation)
 * [Networking](#networking)
+* [Renderer](#renderer)
 * [Scripting](#scripting)
 
 ## How to read this document
@@ -93,6 +93,27 @@ The data files of Genie Engine games have to be parsed and converted into a form
 * [Integrating nyan (discussion)](https://github.com/SFTtech/openage/issues/734)
 * [Scripting API (discussion)](https://github.com/SFTtech/openage/issues/735)
 
+## Game Simulation
+
+### Pathfinding
+
+**Status:** *Planned*
+
+We plan to adopt a pathfinder based on flow-fields to better deal with a high number of units.
+
+**Further Reading**
+
+* [Discussion about new pathfinding and grouping](https://github.com/SFTtech/openage/issues/366)
+* [Crowd Pathfinding and Steering Using Flow Field Tiles](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Steering_Using_Flow_Field_Tiles.pdf)
+
+## Networking
+
+### Matchmaking and Multiplayer Lobby
+
+**Status:** *Planning*
+
+The [openage masterserver](https://github.com/SFTtech/openage-masterserver) provides matchmaking and serves as a registry point for (public) dedicated servers. It is not required for private and/or LAN matches.
+
 ## Renderer
 
 The graphics subsystem is implemented in two levels. The first level is an abstraction over graphics APIs (OpenGL, Vulkan) and provides generic shader execution methods. The second level uses the first to draw openage-specific graphics, i.e. the actual world, units, etc.
@@ -120,27 +141,6 @@ API that is actually specific to openage, and is threadsafe. The level 2 rendere
 **Responsible:** *Vtec234*, *jj*
 
 The engine will support 3D terrain. Terrain textures are painted on the 3D ground and then rendered from the correct camera perspective (dimetric view for AoE2). Drawing the texture is independent from the tiling system.
-
-## Game Simulation
-
-### Pathfinding
-
-**Status:** *Planned*
-
-We plan to adopt a pathfinder based on flow-fields to better deal with a high number of units.
-
-**Further Reading**
-
-* [Discussion about new pathfinding and grouping](https://github.com/SFTtech/openage/issues/366)
-* [Crowd Pathfinding and Steering Using Flow Field Tiles](http://www.gameaipro.com/GameAIPro/GameAIPro_Chapter23_Crowd_Pathfinding_and_Steering_Using_Flow_Field_Tiles.pdf)
-
-## Networking
-
-### Matchmaking and Multiplayer Lobby
-
-**Status:** *Planning*
-
-The [openage masterserver](https://github.com/SFTtech/openage-masterserver) provides matchmaking and serves as a registry point for (public) dedicated servers. It is not required for private and/or LAN matches.
 
 ## Scripting
 
