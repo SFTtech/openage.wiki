@@ -36,17 +36,24 @@ Our CI system [kevin](https://github.com/SFTtech/kevin) checks builds and runs t
 
 Everything concerning the data used for gameplay, including graphics, sounds, unit stats, scripts and interface elements.
 
-### Runtime Database
+### Data Conversion
 
-**Status:** *Finished*
+**Status:** *Design*
 
-**Responsible:** *jj*
+**Responsible:** *mic-e*, *jj*
 
-The runtime gamedata is handled by [nyan](https://github.com/SFTtech/nyan), a typesafe hierarchical key-value database with inheritance and dynamic patching. During a game, nyan takes care of the objects in the game world as well as unit upgrades and updates. nyan is maintained by us and is written specifically for RTS games like Age of Empires 2.
+The data files of Genie Engine games have to be parsed and converted into a format that our modding API understands. Converted data is stored in several open formats, depending on the type of asset.
+
+* **Ingame object stats, interface elements:** `.nyan` files
+* **Graphical assets:** `.png` files for sprite sheets and a `.sprite` format for animation data (e.g. frame delay)
+* **Sounds:** `.opus` files
+* **Random Map Scripts:** openage python API scripts
 
 **Further Reading**
 
-* [Overview of nyan in openage (blogpost)](https://blog.openage.sft.mx/t0-nyan-api-integration.html)
+* [Sprite definition format (discussion)](https://github.com/SFTtech/openage/issues/965)
+* [Integrating nyan (discussion)](https://github.com/SFTtech/openage/issues/734)
+* [Scripting API (discussion)](https://github.com/SFTtech/openage/issues/735)
 
 ### Data Description Language
 
@@ -74,24 +81,17 @@ The interface that exposes engine features to modders and game developers. Our A
 * [nyan API draft](https://github.com/SFTtech/openage/pull/1021)
 * [Description of the API draft (blogpost)](https://blog.openage.sft.mx/d0-openage-modding-api-introduction.html)
 
-### Data Conversion
+### Runtime Database
 
-**Status:** *Design*
+**Status:** *Finished*
 
-**Responsible:** *mic-e*, *jj*
+**Responsible:** *jj*
 
-The data files of Genie Engine games have to be parsed and converted into a format that our modding API understands. Converted data is stored in several open formats, depending on the type of asset.
-
-* **Ingame object stats, interface elements:** `.nyan` files
-* **Graphical assets:** `.png` files for sprite sheets and a `.sprite` format for animation data (e.g. frame delay)
-* **Sounds:** `.opus` files
-* **Random Map Scripts:** openage python API scripts
+The runtime gamedata is handled by [nyan](https://github.com/SFTtech/nyan), a typesafe hierarchical key-value database with inheritance and dynamic patching. During a game, nyan takes care of the objects in the game world as well as unit upgrades and updates. nyan is maintained by us and is written specifically for RTS games like Age of Empires 2.
 
 **Further Reading**
 
-* [Sprite definition format (discussion)](https://github.com/SFTtech/openage/issues/965)
-* [Integrating nyan (discussion)](https://github.com/SFTtech/openage/issues/734)
-* [Scripting API (discussion)](https://github.com/SFTtech/openage/issues/735)
+* [Overview of nyan in openage (blogpost)](https://blog.openage.sft.mx/t0-nyan-api-integration.html)
 
 ## Game Simulation
 
