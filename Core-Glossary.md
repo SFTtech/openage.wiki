@@ -122,7 +122,7 @@ We plan to adopt a pathfinder based on flow-fields to better deal with a high nu
 
 ### Matchmaking and Multiplayer Lobby
 
-**Status:** *Planning*
+**Status:** *Planned*
 
 The [openage masterserver](https://github.com/SFTtech/openage-masterserver) provides matchmaking and serves as a registry point for (public) dedicated servers. It is not required for private and/or LAN matches.
 
@@ -172,7 +172,7 @@ Exposes C++ functions to Python. Cython is used as glue-code.
 
 ### Scripting Modding API
 
-**Status:** *Planning*
+**Status:** *Planned*
 
 Allows modders to create gameplay scripts and change behavior of engine functions. It will probably also be used to setup the UI, for random maps and AI.
 
