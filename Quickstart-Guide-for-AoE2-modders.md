@@ -8,7 +8,7 @@ Nyan manages the configuration of our game entities. For that purpose it provide
 
 **Human-readable plain-text modding**: Everything in the game data files is editable without the need for binary extraction. You just require a text editor. For those of you who are scared of text editors, additional helper tools will be made available.
 
-**Object-oriented**: Game entities are be described as objects with multiple key-value pairs.
+**Object-oriented**: Game entities are defined as objects with multiple key-value pairs.
 
 **Inheritance**: Objects can inherit from other objects instead of redefining everything for a minor change.
 
