@@ -38,7 +38,7 @@ Yes, you can develop any game with the openage engine and we encourage you to do
 
 Yes, that is possible. As the project is free software, there are no licensing fees involved. 
 
-Be aware that you will be required to give your buyers access to the modified source code and modified versions of scripts, media files or documents were taken *from our repositories*. Scripts, media files or documents that you wrote or created *yourself* can be licensed under the terms of your choosing. For example, nyan files, sounds, sprites, animations or a manual can use a proprietary license.
+Be aware that you will be required to give your buyers access to the modified source code and modified versions of scripts, media files or documents that were taken *from our repositories*. Scripts, media files or documents that you wrote or created *yourself* can be licensed under the terms of your choosing. For example, nyan files, sounds, sprites, animations or a manual can use a proprietary license.
 
 If you plan on selling physical copies of your game, make sure to include the GPLv3 license text on the physical medium.
 
