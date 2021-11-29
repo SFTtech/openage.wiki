@@ -1,6 +1,11 @@
-Welcome!
+### openage 2.3.1 (Stable Version)
 
-This [wiki](https://github.com/SFTtech/openage/wiki) should only get content relevant for openage endusers, modders, artists etc.
+<a href="https://linkify.me/JH1CKao"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/JH1CKao">openage for Windows</a>
+
+<a href="https://github.com/SFTtech/openage/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SFTtech/openage/releases">openage for Mac</a>
+
+<a href="https://github.com/SFTtech/openage/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SFTtech/openage/releases">openage for Linux</a>
+
 
 Development
 --------
