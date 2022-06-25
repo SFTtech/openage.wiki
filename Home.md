@@ -1,12 +1,7 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
 
-### openage 2.3.1 (Stable Version)
-
-<a href="https://linkify.me/JH1CKao"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/JH1CKao">openage for Windows</a>
-
-<a href="https://github.com/SFTtech/openage/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SFTtech/openage/releases">openage for Mac</a>
-
-<a href="https://github.com/SFTtech/openage/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SFTtech/openage/releases">openage for Linux</a>
+Releases
+--------
+See https://github.com/SFTtech/openage/releases
 
 
 Development
@@ -38,5 +33,4 @@ Contact
 -------
 
 For any further questions:
-* ask in Matrix at [#sfttech:matrix.org](https://riot.im/app/#/room/#sfttech:matrix.org)
-* ask in IRC at [freenode.net#sfttech](https://webchat.freenode.net/?channels=sfttech)
+* join our Matrix chat at [#sfttech:matrix.org](https://matrix.to/#/#sfttech:matrix.org)
